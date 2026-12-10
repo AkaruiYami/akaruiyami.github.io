@@ -8,7 +8,7 @@
       link.setAttribute('aria-current', 'page');
     }
   });
-  const pages = ['/index.html', '/pages/about.html', '/pages/projects.html', '/pages/music.html', '/pages/contact.html'];
+  const pages = Array.from(nav.querySelectorAll('.nav-link'), link => link.getAttribute('href'));
   let visited = [];
   try {
     const saved = JSON.parse(localStorage.getItem('ay-exploration') || '[]');
@@ -18,6 +18,6 @@
   } catch (_) { visited = pages.includes(current) ? [current] : []; }
   nav.querySelector('#explorer-count').textContent = `${visited.length}/${pages.length}`;
   const status = nav.querySelector('.explorer-status');
-  status.title = visited.length === pages.length ? 'World explorer badge earned — all five pages discovered!' : 'Explore all five pages';
+  status.title = visited.length === pages.length ? `World explorer badge earned — all ${pages.length} pages discovered!` : `Explore all ${pages.length} pages`;
   status.setAttribute('aria-label', `Explored ${visited.length} of ${pages.length} pages`);
 })();
