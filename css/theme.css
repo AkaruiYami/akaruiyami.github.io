@@ -1909,3 +1909,76 @@ main { flex: 1; }
 @media (max-width: 374px) {
   .world-links { flex-wrap: wrap; column-gap: 8px; }
 }
+
+.branding-jumps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  padding-block: 18px;
+}
+.branding-jumps a { padding-block: 8px; }
+.branding-swatches,
+.branding-geometry,
+.branding-rules,
+.branding-policy {
+  display: grid;
+  gap: 16px;
+  margin-block: 20px;
+}
+.branding-swatches { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.branding-geometry { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.branding-policy { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.branding-panel { background: #21191c; border: 1px solid var(--border-soft); }
+.branding-panel-copy { padding: clamp(12px, 2vw, 22px); }
+.branding-panel-copy p:last-child { margin-bottom: 0; }
+.identity-swatch { height: 90px; border-bottom: 1px solid var(--border-soft); }
+.clear-space { align-self: start; text-align: center; }
+.clear-space-frame {
+  max-width: 320px;
+  margin: 0 auto 14px;
+  padding: 10%;
+  border: 1px dashed var(--red-glow);
+  background: #100b0d;
+}
+.clear-space-frame img { width: 100%; height: auto; }
+.branding-sizes {
+  width: 100%;
+  margin-block: 12px;
+  table-layout: fixed;
+  overflow-wrap: anywhere;
+}
+.branding-sizes caption { caption-side: top; color: var(--text-main); }
+.branding-sizes th, .branding-sizes td {
+  padding: 8px 6px;
+  border-bottom: 1px solid var(--border-soft);
+  vertical-align: top;
+}
+.branding-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.branding-pair figure { min-width: 0; margin: 0; }
+.branding-pair figcaption { padding-top: 8px; }
+.branding-demo {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 130px;
+  overflow: hidden;
+  background: #000;
+}
+.branding-demo img { width: min(60%, 128px); height: auto; }
+.demo-contrast { background: #fff4f6; }
+.demo-crowding span {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  color: #fff;
+  white-space: nowrap;
+}
+.demo-stretch img { transform: scaleX(1.6); }
+@media (max-width: 767px) {
+  .branding-swatches { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .branding-geometry, .branding-policy { grid-template-columns: 1fr; }
+}

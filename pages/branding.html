@@ -18,7 +18,7 @@
   <meta name="twitter:image" content="https://www.akaruiyami.my/statics/assets/AY-INS-001-original-square.png">
   <link rel="icon" type="image/png" sizes="96x96" href="/statics/assets/favicon.png">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="/css/theme.css?v=20261210-2" rel="stylesheet">
+  <link href="/css/theme.css?v=20261210-3" rel="stylesheet">
 </head>
 <body class="d-flex flex-column min-vh-100">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -40,6 +40,13 @@
         </figure>
       </div>
     </section>
+
+    <nav class="container branding-jumps" aria-label="On this page">
+      <a href="#identity-colours">Identity colours</a>
+      <a href="#geometry">Geometry &amp; legibility</a>
+      <a href="#usage-examples">Usage examples</a>
+      <a href="#usage-policy">Usage policy</a>
+    </nav>
 
     <section class="container branding-section branding-story" aria-labelledby="meaning-heading">
       <h2 id="meaning-heading">The story in the shape</h2>
@@ -117,17 +124,114 @@
       </details>
     </section>
 
-    <section class="container branding-section branding-story" aria-labelledby="usage-heading">
-      <h2 id="usage-heading">Using the mark</h2>
+    <section id="identity-colours" class="container branding-section" aria-labelledby="colour-heading">
+      <h2 id="colour-heading">Identity colours</h2>
+      <p>Crimson provides the colour and glow. White draws the mark against black.</p>
+      <div class="branding-swatches">
+        <div class="branding-panel">
+          <div class="identity-swatch" style="background-color: #DC143C" aria-hidden="true"></div>
+          <div class="branding-panel-copy"><h3>Akarui Crimson</h3><p><code>#DC143C</code> · Flat colour</p></div>
+        </div>
+        <div class="branding-panel">
+          <div class="identity-swatch" style="background-color: #FF243F" aria-hidden="true"></div>
+          <div class="branding-panel-copy"><h3>Neon Crimson</h3><p><code>#FF243F</code> · Glow</p></div>
+        </div>
+        <div class="branding-panel">
+          <div class="identity-swatch" style="background-color: #FFFFFF" aria-hidden="true"></div>
+          <div class="branding-panel-copy"><h3>Akarui White</h3><p><code>#FFFFFF</code> · Linework</p></div>
+        </div>
+        <div class="branding-panel">
+          <div class="identity-swatch" style="background-color: #000000" aria-hidden="true"></div>
+          <div class="branding-panel-copy"><h3>Yami Black</h3><p><code>#000000</code> · Foundation</p></div>
+        </div>
+      </div>
+      <p>Use these values for future work and keep the colours in the supplied artwork intact.</p>
+    </section>
+
+    <section id="geometry" class="container branding-section" aria-labelledby="geometry-heading">
+      <h2 id="geometry-heading">Geometry &amp; legibility</h2>
+      <div class="branding-geometry">
+        <figure class="branding-panel branding-panel-copy clear-space">
+          <div class="clear-space-frame" aria-hidden="true">
+            <img src="/statics/assets/AY-INS-006-transparent-neon.png" width="1254" height="1254" alt="" loading="lazy">
+          </div>
+          <figcaption>Clear-space illustration · Leave at least 10% of the visible mark’s width on every side</figcaption>
+        </figure>
+        <div>
+          <h3>Give it room</h3>
+          <p>Keep text, borders, and other marks outside the clear space. Measure neon from the outer glow and exclude any empty banner padding. Resize evenly to preserve the shapes and symmetry.</p>
+          <table class="branding-sizes">
+            <caption>Provisional minimum widths</caption>
+            <thead><tr><th scope="col">Artwork</th><th scope="col">Digital</th><th scope="col">Print</th></tr></thead>
+            <tbody>
+            <tr><th scope="row">Original</th><td>128 px</td><td>30 mm</td></tr>
+            <tr><th scope="row">Banner</th><td>384 px canvas width</td><td>90 mm canvas width</td></tr>
+            <tr><th scope="row">Crimson</th><td>64 px</td><td>15 mm</td></tr>
+            <tr><th scope="row">White</th><td>64 px</td><td>15 mm</td></tr>
+            <tr><th scope="row">Black</th><td>64 px</td><td>15 mm</td></tr>
+            <tr><th scope="row">Neon Overlay</th><td>128 px</td><td>Not recommended</td></tr>
+            </tbody>
+          </table>
+          <p>If the details are hard to read, go larger or choose another approved variant.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="usage-examples" class="container branding-section" aria-labelledby="examples-heading">
+      <h2 id="examples-heading">Usage examples</h2>
+      <div class="branding-rules">
+        <article class="branding-panel branding-panel-copy">
+          <h3>Contrast</h3>
+          <div class="branding-pair">
+            <figure>
+              <div class="branding-demo" aria-hidden="true"><img src="/statics/assets/AY-INS-006-transparent-neon.png" width="1254" height="1254" alt="" loading="lazy"></div>
+              <figcaption><strong>Do</strong> · Show the neon glow against a dark surface.</figcaption>
+            </figure>
+            <figure>
+              <div class="branding-demo demo-contrast" aria-hidden="true"><img src="/statics/assets/AY-INS-006-transparent-neon.png" width="1254" height="1254" alt="" loading="lazy"></div>
+              <figcaption><strong>Avoid</strong> · The white lines are harder to see on a pale surface.</figcaption>
+            </figure>
+          </div>
+        </article>
+        <article class="branding-panel branding-panel-copy">
+          <h3>Clear space</h3>
+          <div class="branding-pair">
+            <figure>
+              <div class="branding-demo" aria-hidden="true"><img src="/statics/assets/AY-INS-004-monochrome-white.png" width="1254" height="1254" alt="" loading="lazy"></div>
+              <figcaption><strong>Do</strong> · Give the mark room on all sides.</figcaption>
+            </figure>
+            <figure>
+              <div class="branding-demo demo-crowding" aria-hidden="true"><img src="/statics/assets/AY-INS-004-monochrome-white.png" width="1254" height="1254" alt="" loading="lazy"><span>Project title</span></div>
+              <figcaption><strong>Avoid</strong> · Nearby text can crowd the mark.</figcaption>
+            </figure>
+          </div>
+        </article>
+        <article class="branding-panel branding-panel-copy">
+          <h3>Proportions</h3>
+          <div class="branding-pair">
+            <figure>
+              <div class="branding-demo" aria-hidden="true"><img src="/statics/assets/AY-INS-004-monochrome-white.png" width="1254" height="1254" alt="" loading="lazy"></div>
+              <figcaption><strong>Do</strong> · Resize the mark evenly in both directions.</figcaption>
+            </figure>
+            <figure>
+              <div class="branding-demo demo-stretch" aria-hidden="true"><img src="/statics/assets/AY-INS-004-monochrome-white.png" width="1254" height="1254" alt="" loading="lazy"></div>
+              <figcaption><strong>Avoid</strong> · Stretching changes the shape of the mark.</figcaption>
+            </figure>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="usage-policy" class="container branding-section" aria-labelledby="policy-heading">
+      <h2 id="policy-heading">Usage policy</h2>
+      <div class="branding-policy">
+        <article class="branding-panel branding-panel-copy"><h3>AkaruiYami’s own work</h3><p>I use the mark on my personal and official work, from profiles and projects to publications and merchandise.</p></article>
+        <article class="branding-panel branding-panel-copy"><h3>Reference and commentary</h3><p>For factual identification, education, reporting, or commentary, use the mark accurately and only as much as needed. Applicable rights and exceptions still apply.</p></article>
+        <article class="branding-panel branding-panel-copy"><h3>Endorsement and affiliation</h3><p>Get explicit approval before presenting a project or collaboration as endorsed by or affiliated with AkaruiYami. Describe the actual relationship and avoid implying sponsorship.</p></article>
+        <article class="branding-panel branding-panel-copy"><h3>Commercial and organisational use</h3><p>Third-party commercial or organisational use requires written permission. Ask before using the mark for branding, promotions, adaptations, or merchandise.</p></article>
+      </div>
       <div class="branding-copy">
-        <ul>
-          <li>Keep the shapes, proportions, and colours intact. Resize evenly and keep the whole mark visible.</li>
-          <li>Leave at least 10% of the mark’s visible width clear on every side. Measure from the outside of the glow and leave out any empty banner padding.</li>
-          <li>Choose a background with enough contrast. Use White and Neon Overlay on dark backgrounds and Black on light ones. Keep any background built into the artwork.</li>
-          <li>For factual reference, education, reporting, or commentary, use the mark accurately and only as much as needed. Describe your actual relationship to AkaruiYami and avoid implying sponsorship or endorsement.</li>
-        </ul>
         <h3>Ask about permission</h3>
-        <p>Ask before using the mark for branding, promotion, adaptations, merchandise, endorsement, or affiliation. Third-party commercial or organisational use requires written permission, subject to applicable rights and exceptions.</p>
         <a class="btn btn-primary" href="/pages/contact.html">Contact AkaruiYami</a>
         <details class="branding-disclosure">
           <summary>What to include in your request</summary>
